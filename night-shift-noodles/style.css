@@ -1,0 +1,41 @@
+:root{color-scheme:dark;--night:#120b22;--plum:#231440;--ink:#f6effc;--soft:#c9bbdf;--cyan:#1fdcea;--pink:#ff2e6e;--lamp:#fff3a0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--cyan)}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+.in{max-width:1120px;margin:0 auto;padding-inline:max(20px,4vw)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:10px}
+nav a{padding-block:10px}
+.hero{background:#0c0716}
+.hero img{width:100%;max-width:1280px;margin:0 auto}
+.lead{padding-block:36px 48px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.lead p{margin:0;font-size:21px;line-height:1.5}
+.stores{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.stores li{border:2px solid var(--cyan);border-radius:6px;padding:12px 18px;background:var(--plum)}
+.stores li+li{border-color:var(--pink)}
+.stores span{display:block;color:var(--lamp);font-size:15px;line-height:1.3}
+.stores strong{font-size:21px;line-height:1.3}
+h1,h2{font-weight:800;line-height:1.15;margin:0}
+h1{font-size:0}
+h2{font-size:clamp(28px,4vw,38px)}
+.band{padding-block:56px}
+.plum{background:var(--plum)}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.places img{width:100%;image-rendering:pixelated}
+h3{font-size:21px;line-height:1.3;margin:16px 0 4px}
+.places p{margin:0;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(6,250px);gap:16px;margin-top:28px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:16px}
+.shots img{scroll-snap-align:start}
+.facts{columns:2;column-gap:56px;padding-left:20px;margin:24px 0 0}
+.facts li{margin-bottom:10px;break-inside:avoid}
+footer{padding-block:32px 48px;color:var(--soft)}
+footer p{margin:0 0 6px}
+@media(max-width:760px){
+.lead,.places{grid-template-columns:minmax(0,1fr)}
+.lead p{font-size:19px}
+.shots{grid-template-columns:repeat(6,58vw);margin-inline:-20px;padding-inline:20px;padding-bottom:12px}
+.shots img{scroll-snap-align:center}
+.facts{columns:1}
+.band{padding-block:44px}
+}
